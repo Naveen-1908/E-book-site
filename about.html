@@ -1,0 +1,54 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>About — eBook Library</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div id="bg-glow-layer" aria-hidden="true"></div>
+  <canvas id="bg-particles" aria-hidden="true"></canvas>
+  <div id="bg-waves" aria-hidden="true"><svg viewBox="0 0 1440 220" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="wg" x1="0" x2="1"><stop offset="0" stop-color="#7c3aed"/><stop offset="1" stop-color="#06b6d4"/></linearGradient></defs><path d="M0,64 C120,120 360,10 720,80 C1080,150 1320,40 1440,96 L1440,220 L0,220 Z" fill="url(#wg)"></path></svg></div>
+  <div class="container">
+    <header class="header">
+      <div class="brand">
+        <div class="logo">EB</div>
+        <div>
+          <div style="font-weight:800">eBook Library</div>
+          <div style="font-size:12px;color:var(--muted)">Clean • Fast • Exam-friendly</div>
+        </div>
+      </div>
+      <nav class="nav">
+        <a href="index.html">Home</a>
+        <a href="books.html">Books</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </header>
+
+    <main role="main" aria-label="Main content">
+      <section class="hero" style="grid-template-columns:1fr">
+        <div class="hero-card">
+          <h1>About this project</h1>
+          <p>This redesign provides a simple, modern UI suitable for exam projects. It uses plain HTML, CSS and a small amount of JavaScript — no frameworks required.</p>
+          <p style="color:var(--muted)">What changed: simplified layout, responsive cards, search filter, and cleaner navigation.</p>
+        </div>
+      </section>
+
+      <section style="margin-top:18px">
+        <h2>Goals</h2>
+        <ul style="color:var(--muted)">
+          <li>Make the UI exam-friendly and fast to load</li>
+          <li>Keep code easy to understand</li>
+          <li>Use existing images and assets</li>
+        </ul>
+      </section>
+
+      <div class="footer">© 2025 eBook Library</div>
+    </main>
+  </div>
+  <script src="js/script.js"></script>
+</body>
+</html>

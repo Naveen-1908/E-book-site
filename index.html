@@ -1,0 +1,226 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>eBook Library — Modern UI</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<!-- Background Effect Layers -->
+<div class="bg-animated"></div>
+<div class="bg-noise"></div>
+
+<!-- Background Effects -->
+<div class="bg-gradient"></div>
+<div class="bg-glow"></div>
+
+
+<div class="container">
+
+  <!-- HEADER -->
+  <header class="header">
+    <div class="brand">
+      <div class="logo">EB</div>
+      <div>
+        <div style="font-weight:800">eBook Library</div>
+        <div style="font-size:12px;color:var(--muted)">Clean • Fast • Exam-friendly</div>
+      </div>
+    </div>
+    <nav class="nav">
+      <a href="index.html">Home</a>
+      <a href="books.html">Books</a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero">
+    <div class="hero-card">
+      <h1>Find your next read</h1>
+      <p>Browse a curated collection of eBooks with images and categories.</p>
+      <input id="q" placeholder="Search books..." />
+    </div>
+  </section>
+
+  <!-- BOOK GRID -->
+  <section style="margin-top:20px">
+    <h2>Popular & Recent Books</h2>
+
+    <div class="grid" id="booksGrid">
+
+      <!-- FIRST 12 BOOKS (ALWAYS VISIBLE) -->
+
+     <!-- Book 1 -->
+<div class="card" data-cat="python">
+  <img class="cover" src="images/cover2.svg">
+  <h3>Python Crash</h3>
+  <p>Fast track to Python.</p>
+</div>
+
+<!-- Book 2 -->
+<div class="card" data-cat="js">
+  <img class="cover" src="images/cover3.svg">
+  <h3>JS Deep Dive</h3>
+  <p>Modern JavaScript concepts.</p>
+</div>
+
+<!-- Book 3 -->
+<div class="card" data-cat="exam">
+  <img class="cover" src="images/cover4.svg">
+  <h3>Exam Shortnotes</h3>
+  <p>Quick exam revisions.</p>
+</div>
+
+      <!-- Book 4 -->
+<div class="card" data-cat="data science">
+  <img class="cover" src="images/cover5.svg">
+  <h3>Data Science</h3>
+  <p>Data analysis basics.</p>
+</div>
+
+<!-- Book 5 -->
+<div class="card" data-cat="kubernotes">
+  <img class="cover" src="images/cover6.svg">
+  <h3>Kubernetes</h3>
+  <p>Container orchestration.</p>
+</div>
+
+<!-- Book 6 -->
+<div class="card" data-cat="design">
+<img class="cover" src="images/cover7.svg">
+  
+  <h3>Design Patterns</h3>
+  <p>Reusable software solutions.</p>
+</div>
+      <div class="card" data-cat="web">
+        <img class="cover" src="images/cover8.svg">
+        <h3>Web Apps</h3>
+        <p>HTML, CSS & JS.</p>
+      </div>
+
+      <div class="card" data-cat="data">
+        <img class="cover" src="images/cover9.svg">
+        <h3>Machine Learning</h3>
+        <p>Hands-on ML projects.</p>
+      </div>
+
+      <div class="card" data-cat="design">
+        <img class="cover" src="images/cover1.svg">
+        <h3>Design Patterns</h3>
+        <p>Reusable solutions.</p>
+      </div>
+
+      <div class="card" data-cat="system">
+        <img class="cover" src="images/cover10.svg">
+        <h3>System Design</h3>
+        <p>Scalable architecture.</p>
+      </div>
+
+      <div class="card" data-cat="mobile">
+        <img class="cover" src="images/cover11.svg">
+        <h3>Mobile Development</h3>
+        <p>Android & iOS basics.</p>
+      </div>
+
+      <div class="card" data-cat="cloud">
+        <img class="cover" src="images/cover12.svg">
+        <h3>Cloud Basics</h3>
+        <p>Cloud platforms intro.</p>
+      </div>
+
+      <!-- EXTRA 10 BOOKS (LOAD MORE) -->
+
+      <div class="card extra">
+        <div class="badge">RECENT</div>
+        <img class="cover" src="images/cover13.svg">
+        <h3>DevOps Essentials</h3>
+        <p>CI/CD & automation.</p>
+      </div>
+
+      <div class="card extra">
+        <img class="cover" src="images/cover14.svg">
+        <h3>React Recipes</h3>
+        <p>Practical React patterns.</p>
+      </div>
+
+      <div class="card extra">
+        <img class="cover" src="images/cover15.svg">
+        <h3>CSS Mastery</h3>
+        <p>Advanced UI styling.</p>
+      </div>
+
+      <div class="card extra">
+        <img class="cover" src="images/cover16.svg">
+        <h3>Node.js Guide</h3>
+        <p>Backend with Node.</p>
+      </div>
+
+      <div class="card extra">
+        <img class="cover" src="images/cover17.svg">
+        <h3>TypeScript</h3>
+        <p>Safer JavaScript.</p>
+      </div>
+
+      <div class="card extra">
+        <img class="cover" src="images/cover18.svg">
+        <h3>Docker Hands-on</h3>
+        <p>Container basics.</p>
+      </div>
+
+      <div class="card extra">
+        <img class="cover" src="images/cover19.svg">
+        <h3>Kubernetes</h3>
+        <p>Cluster management.</p>
+      </div>
+
+      <div class="card extra">
+        <img class="cover" src="images/cover20.svg">
+        <h3>Cyber Security</h3>
+        <p>Security fundamentals.</p>
+      </div>
+
+      <div class="card extra">
+        <img class="cover" src="testing.png">
+        <h3>Software Testing</h3>
+        <p>Manual & automation.</p>
+      </div>
+
+      <div class="card extra">
+        <img class="cover" src="images/cover22.svg">
+        <h3>UX Fundamentals</h3>
+        <p>User experience basics.</p>
+      </div>
+
+    </div>
+
+    <!-- LOAD MORE BUTTON -->
+    <div style="text-align:center;margin-top:20px">
+      <button id="loadMoreBtn" class="filter-btn">Load More Books</button>
+    </div>
+
+  </section>
+
+  <footer class="footer">
+    © 2025 eBook Library
+  </footer>
+
+</div>
+
+<!-- LOAD MORE SCRIPT -->
+<script>
+  const btn = document.getElementById("loadMoreBtn");
+  const extraBooks = document.querySelectorAll(".card.extra");
+
+  extraBooks.forEach(b => b.style.display = "none");
+
+  btn.addEventListener("click", () => {
+    extraBooks.forEach(b => b.style.display = "block");
+    btn.style.display = "none";
+  });
+</script>
+
+</body>
+</html>

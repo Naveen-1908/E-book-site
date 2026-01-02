@@ -1,0 +1,350 @@
+
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Books — eBook Library</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <div id="bg-glow-layer" aria-hidden="true"></div>
+  <canvas id="bg-particles" aria-hidden="true"></canvas>
+  <div id="bg-waves" aria-hidden="true"><svg viewBox="0 0 1440 220" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg"><defs><linearGradient id="wg" x1="0" x2="1"><stop offset="0" stop-color="#7c3aed"/><stop offset="1" stop-color="#06b6d4"/></linearGradient></defs><path d="M0,64 C120,120 360,10 720,80 C1080,150 1320,40 1440,96 L1440,220 L0,220 Z" fill="url(#wg)"></path></svg></div>
+  <div class="container">
+    <header class="header">
+      <div class="brand">
+        <div class="logo">EB</div>
+        <div>
+          <div style="font-weight:800">eBook Library</div>
+          <div style="font-size:12px;color:var(--muted)">Clean • Fast • Exam-friendly</div>
+        </div>
+      </div>
+      <nav class="nav">
+        <a href="index.html">Home</a>
+        <a href="books.html">Books</a>
+        <a href="about.html">About</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+    </header>
+
+    <main role="main" aria-label="Main content">
+      <section style="margin-top:18px">
+        <h1>All Books</h1>
+        <p style="color:var(--muted)">Full collection with animated covers and previews.</p>
+
+        <div class="grid" style="margin-top:14px">
+
+          <div class="card" data-cat="programming" tabindex="0" role="button" aria-haspopup="dialog">
+            <div class='badge'>NEW
+            
+            <div class="rating" aria-label="Rating" role="group" data-id="book_unknown">
+              <div class="stars" tabindex="0" aria-label="Rate this book">
+                <button class="star" data-value="1" aria-label="1 star">☆</button>
+                <button class="star" data-value="2" aria-label="2 stars">☆</button>
+                <button class="star" data-value="3" aria-label="3 stars">☆</button>
+                <button class="star" data-value="4" aria-label="4 stars">☆</button>
+                <button class="star" data-value="5" aria-label="5 stars">☆</button>
+              </div>
+              <div class="rating-info" aria-hidden="true"><span class="avg">0.0</span> (<span class="count">0</span>)</div>
+            </div>
+
+          </div>
+            <img class="cover" src="images/cover2.svg" alt="Python Crash" loading="lazy">
+            <h3>Python Crash</h3>
+            <p>Fast track to Python — practical examples.</p>
+          </div>
+
+          <div class="card" data-cat="programming" tabindex="0" role="button" aria-haspopup="dialog">
+            
+            <img class="cover" src="images/cover3.svg" alt="JS Deep Dive" loading="lazy">
+            <h3>JS Deep Dive</h3>
+            <p>Modern JavaScript explained.</p>
+            
+            <div class="rating" aria-label="Rating" role="group" data-id="cover3_svg">
+              <div class="stars" tabindex="0" aria-label="Rate this book">
+                <button class="star" data-value="1" aria-label="1 star">☆</button>
+                <button class="star" data-value="2" aria-label="2 stars">☆</button>
+                <button class="star" data-value="3" aria-label="3 stars">☆</button>
+                <button class="star" data-value="4" aria-label="4 stars">☆</button>
+                <button class="star" data-value="5" aria-label="5 stars">☆</button>
+              </div>
+              <div class="rating-info" aria-hidden="true"><span class="avg">0.0</span> (<span class="count">0</span>)</div>
+            </div>
+
+          </div>
+
+          <div class="card" data-cat="exam" tabindex="0" role="button" aria-haspopup="dialog">
+            
+            <img class="cover" src="images/cover4.svg" alt="Exam Shortnotes" loading="lazy">
+            <h3>Exam Shortnotes</h3>
+            <p>Concise summaries for quick revisions.</p>
+            
+            <div class="rating" aria-label="Rating" role="group" data-id="cover4_svg">
+              <div class="stars" tabindex="0" aria-label="Rate this book">
+                <button class="star" data-value="1" aria-label="1 star">☆</button>
+                <button class="star" data-value="2" aria-label="2 stars">☆</button>
+                <button class="star" data-value="3" aria-label="3 stars">☆</button>
+                <button class="star" data-value="4" aria-label="4 stars">☆</button>
+                <button class="star" data-value="5" aria-label="5 stars">☆</button>
+              </div>
+              <div class="rating-info" aria-hidden="true"><span class="avg">0.0</span> (<span class="count">0</span>)</div>
+            </div>
+
+          </div>
+
+          <div class="card" data-cat="data" tabindex="0" role="button" aria-haspopup="dialog">
+            
+            <img class="cover" src="images/cover5.svg" alt="Data Science" loading="lazy">
+            <h3>Data Science</h3>
+            <p>Practical guide to data analysis.</p>
+            
+            <div class="rating" aria-label="Rating" role="group" data-id="cover5_svg">
+              <div class="stars" tabindex="0" aria-label="Rate this book">
+                <button class="star" data-value="1" aria-label="1 star">☆</button>
+                <button class="star" data-value="2" aria-label="2 stars">☆</button>
+                <button class="star" data-value="3" aria-label="3 stars">☆</button>
+                <button class="star" data-value="4" aria-label="4 stars">☆</button>
+                <button class="star" data-value="5" aria-label="5 stars">☆</button>
+              </div>
+              <div class="rating-info" aria-hidden="true"><span class="avg">0.0</span> (<span class="count">0</span>)</div>
+            </div>
+
+          </div>
+
+          <div class="card" data-cat="programming" tabindex="0" role="button" aria-haspopup="dialog">
+            
+            <img class="cover" src="images/cover6.svg" alt="Algorithms" loading="lazy">
+            <h3>Algorithms</h3>
+            <p>Solved examples and explanations.</p>
+            
+            <div class="rating" aria-label="Rating" role="group" data-id="cover6_svg">
+              <div class="stars" tabindex="0" aria-label="Rate this book">
+                <button class="star" data-value="1" aria-label="1 star">☆</button>
+                <button class="star" data-value="2" aria-label="2 stars">☆</button>
+                <button class="star" data-value="3" aria-label="3 stars">☆</button>
+                <button class="star" data-value="4" aria-label="4 stars">☆</button>
+                <button class="star" data-value="5" aria-label="5 stars">☆</button>
+              </div>
+              <div class="rating-info" aria-hidden="true"><span class="avg">0.0</span> (<span class="count">0</span>)</div>
+            </div>
+
+          </div>
+
+          <div class="card" data-cat="databases" tabindex="0" role="button" aria-haspopup="dialog">
+            
+            <img class="cover" src="images/cover7.svg" alt="Databases" loading="lazy">
+            <h3>Databases</h3>
+            <p>SQL & NoSQL concepts.</p>
+            
+            <div class="rating" aria-label="Rating" role="group" data-id="cover7_svg">
+              <div class="stars" tabindex="0" aria-label="Rate this book">
+                <button class="star" data-value="1" aria-label="1 star">☆</button>
+                <button class="star" data-value="2" aria-label="2 stars">☆</button>
+                <button class="star" data-value="3" aria-label="3 stars">☆</button>
+                <button class="star" data-value="4" aria-label="4 stars">☆</button>
+                <button class="star" data-value="5" aria-label="5 stars">☆</button>
+              </div>
+              <div class="rating-info" aria-hidden="true"><span class="avg">0.0</span> (<span class="count">0</span>)</div>
+            </div>
+
+          </div>
+
+          <div class="card" data-cat="web" tabindex="0" role="button" aria-haspopup="dialog">
+            
+            <img class="cover" src="images/cover8.svg" alt="Web Apps" loading="lazy">
+            <h3>Web Apps</h3>
+            <p>Build modern websites.</p>
+            
+            <div class="rating" aria-label="Rating" role="group" data-id="cover8_svg">
+              <div class="stars" tabindex="0" aria-label="Rate this book">
+                <button class="star" data-value="1" aria-label="1 star">☆</button>
+                <button class="star" data-value="2" aria-label="2 stars">☆</button>
+                <button class="star" data-value="3" aria-label="3 stars">☆</button>
+                <button class="star" data-value="4" aria-label="4 stars">☆</button>
+                <button class="star" data-value="5" aria-label="5 stars">☆</button>
+              </div>
+              <div class="rating-info" aria-hidden="true"><span class="avg">0.0</span> (<span class="count">0</span>)</div>
+            </div>
+
+          </div>
+
+          <div class="card" data-cat="data" tabindex="0" role="button" aria-haspopup="dialog">
+            
+            <img class="cover" src="images/cover9.svg" alt="Machine Learning" loading="lazy">
+            <h3>Machine Learning</h3>
+            <p>Hands-on projects.</p>
+            
+            <div class="rating" aria-label="Rating" role="group" data-id="cover9_svg">
+              <div class="stars" tabindex="0" aria-label="Rate this book">
+                <button class="star" data-value="1" aria-label="1 star">☆</button>
+                <button class="star" data-value="2" aria-label="2 stars">☆</button>
+                <button class="star" data-value="3" aria-label="3 stars">☆</button>
+                <button class="star" data-value="4" aria-label="4 stars">☆</button>
+                <button class="star" data-value="5" aria-label="5 stars">☆</button>
+              </div>
+              <div class="rating-info" aria-hidden="true"><span class="avg">0.0</span> (<span class="count">0</span>)</div>
+            </div>
+
+          </div>
+
+          <div class="card" data-cat="design" tabindex="0" role="button" aria-haspopup="dialog">
+            
+            <img class="cover" src="images/cover1.svg" alt="Design Patterns" loading="lazy">
+            <h3>Design Patterns</h3>
+            <p>Reusable software solutions.</p>
+            
+            <div class="rating" aria-label="Rating" role="group" data-id="cover1_svg">
+              <div class="stars" tabindex="0" aria-label="Rate this book">
+                <button class="star" data-value="1" aria-label="1 star">☆</button>
+                <button class="star" data-value="2" aria-label="2 stars">☆</button>
+                <button class="star" data-value="3" aria-label="3 stars">☆</button>
+                <button class="star" data-value="4" aria-label="4 stars">☆</button>
+                <button class="star" data-value="5" aria-label="5 stars">☆</button>
+              </div>
+              <div class="rating-info" aria-hidden="true"><span class="avg">0.0</span> (<span class="count">0</span>)</div>
+            </div>
+
+          </div>
+
+          <div class="card" data-cat="system" tabindex="0" role="button" aria-haspopup="dialog">
+            
+            <img class="cover" src="images/cover10.svg" alt="System Design" loading="lazy">
+            <h3>System Design</h3>
+            <p>Architecture for scalable systems.</p>
+            
+            <div class="rating" aria-label="Rating" role="group" data-id="cover10_svg">
+              <div class="stars" tabindex="0" aria-label="Rate this book">
+                <button class="star" data-value="1" aria-label="1 star">☆</button>
+                <button class="star" data-value="2" aria-label="2 stars">☆</button>
+                <button class="star" data-value="3" aria-label="3 stars">☆</button>
+                <button class="star" data-value="4" aria-label="4 stars">☆</button>
+                <button class="star" data-value="5" aria-label="5 stars">☆</button>
+              </div>
+              <div class="rating-info" aria-hidden="true"><span class="avg">0.0</span> (<span class="count">0</span>)</div>
+            </div>
+
+          </div>
+
+          <div class="card" data-cat="mobile" tabindex="0" role="button" aria-haspopup="dialog">
+            
+            <img class="cover" src="images/cover11.svg" alt="Mobile Dev" loading="lazy">
+            <h3>Mobile Dev</h3>
+            <p>App building essentials.</p>
+            
+            <div class="rating" aria-label="Rating" role="group" data-id="cover11_svg">
+              <div class="stars" tabindex="0" aria-label="Rate this book">
+                <button class="star" data-value="1" aria-label="1 star">☆</button>
+                <button class="star" data-value="2" aria-label="2 stars">☆</button>
+                <button class="star" data-value="3" aria-label="3 stars">☆</button>
+                <button class="star" data-value="4" aria-label="4 stars">☆</button>
+                <button class="star" data-value="5" aria-label="5 stars">☆</button>
+              </div>
+              <div class="rating-info" aria-hidden="true"><span class="avg">0.0</span> (<span class="count">0</span>)</div>
+            </div>
+
+          </div>
+
+          <div class="card" data-cat="cloud" tabindex="0" role="button" aria-haspopup="dialog">
+            
+            <img class="cover" src="images/cover12.svg" alt="Cloud Basics" loading="lazy">
+            <h3>Cloud Basics</h3>
+            <p>Intro to cloud platforms.</p>
+            
+            <div class="rating" aria-label="Rating" role="group" data-id="cover12_svg">
+              <div class="stars" tabindex="0" aria-label="Rate this book">
+                <button class="star" data-value="1" aria-label="1 star">☆</button>
+                <button class="star" data-value="2" aria-label="2 stars">☆</button>
+                <button class="star" data-value="3" aria-label="3 stars">☆</button>
+                <button class="star" data-value="4" aria-label="4 stars">☆</button>
+                <button class="star" data-value="5" aria-label="5 stars">☆</button>
+              </div>
+              <div class="rating-info" aria-hidden="true"><span class="avg">0.0</span> (<span class="count">0</span>)</div>
+            </div>
+
+          </div>
+
+        
+
+          <div class="card extra" data-cat="devops" style="display:none" tabindex="0" role="button" aria-haspopup="dialog">
+            <img class="cover" src="devops-flow.png" alt="DevOps Essentials" loading="lazy">
+            <h3>DevOps Essentials</h3>
+            <p>DevOps practices, CI/CD pipelines and automation.</p>
+          </div>
+
+          <div class="card extra" data-cat="programming" style="display:none" tabindex="0" role="button" aria-haspopup="dialog">
+            <img class="cover" src="images/cover14.svg" alt="React Recipes" loading="lazy">
+            <h3>React Recipes</h3>
+            <p>Practical recipes and patterns in React.</p>
+          </div>
+
+          <div class="card extra" data-cat="design" style="display:none" tabindex="0" role="button" aria-haspopup="dialog">
+            <img class="cover" src="images/cover15.svg" alt="CSS Mastery" loading="lazy">
+            <h3>CSS Mastery</h3>
+            <p>Advanced CSS techniques for modern UIs.</p>
+          </div>
+
+          <div class="card extra" data-cat="programming" style="display:none" tabindex="0" role="button" aria-haspopup="dialog">
+            <img class="cover" src="images/cover16.svg" alt="Node.js Guide" loading="lazy">
+            <h3>Node.js Guide</h3>
+            <p>Building servers with Node.js.</p>
+          </div>
+
+          <div class="card extra" data-cat="programming" style="display:none" tabindex="0" role="button" aria-haspopup="dialog">
+            <img class="cover" src="images/cover17.svg" alt="TypeScript" loading="lazy">
+            <h3>TypeScript</h3>
+            <p>TypeScript for safer code.</p>
+          </div>
+
+          <div class="card extra" data-cat="devops" style="display:none" tabindex="0" role="button" aria-haspopup="dialog">
+            <img class="cover" src="docker-basics.png" alt="Docker Hands-on" loading="lazy">
+            <h3>Docker Hands-on</h3>
+            <p>Containers, Dockerfiles, and best practices.</p>
+          </div>
+
+          <div class="card extra" data-cat="devops" style="display:none" tabindex="0" role="button" aria-haspopup="dialog">
+            <img class="cover" src="images/cover19.svg" alt="Kubernetes" loading="lazy">
+            <h3>Kubernetes</h3>
+            <p>Kubernetes basics and clusters.</p>
+          </div>
+
+          <div class="card extra" data-cat="security" style="display:none" tabindex="0" role="button" aria-haspopup="dialog">
+            <img class="cover" src="images/cover20.svg" alt="Security 101" loading="lazy">
+            <h3>Security 101</h3>
+            <p>Security basics for developers.</p>
+          </div>
+
+          <div class="card extra" data-cat="testing" style="display:none" tabindex="0" role="button" aria-haspopup="dialog">
+            <img class="cover" src="images/cover21.svg" alt="Testing Strategies" loading="lazy">
+            <h3>Testing Strategies</h3>
+            <p>Strategies for reliable tests.</p>
+          </div>
+
+          <div class="card extra" data-cat="design" style="display:none" tabindex="0" role="button" aria-haspopup="dialog">
+            <img class="cover" src="images/cover22.svg" alt="UX Fundamentals" loading="lazy">
+            <h3>UX Fundamentals</h3>
+            <p>User experience principles.</p>
+          </div>
+
+          <div class="card extra" data-cat="performance" style="display:none" tabindex="0" role="button" aria-haspopup="dialog">
+            <img class="cover" src="images/cover23.svg" alt="Performance" loading="lazy">
+            <h3>Performance</h3>
+            <p>Techniques to improve app speed.</p>
+          </div>
+
+          <div class="card extra" data-cat="career" style="display:none" tabindex="0" role="button" aria-haspopup="dialog">
+            <img class="cover" src="images/cover24.svg" alt="Career Guide" loading="lazy">
+            <h3>Career Guide</h3>
+            <p>Tips to grow your tech career.</p>
+          </div>
+
+        </div>
+        <div style="text-align:center;margin-top:18px"><button id="loadMoreBtn" class="filter-btn">Load more books</button></div>
+      </section>
+
+      <div class="footer">© 2025 eBook Library</div>
+    </main>
+  </div>
+  <script src="js/script.js"></script>
+</body>
+</html>
